@@ -1,5 +1,6 @@
 Deze wiki bevat documentatie van twee onderdelen:
 
-de officiële Saxion Roosters REST API
-onze eigen API (binnenkort)
+* de officiële Saxion Roosters REST API
+* onze eigen API (binnenkort)
+
 Saxion heeft 1 mei 2018, met het oog op de Algemene verordening gegevensbescherming, een nieuwe REST API voor de roosters geïmplementeerd. Bij deze nieuwe API is het vereist om de student/docent in te laten loggen door middel van het Surfconext SSO (Single Sign On) systeem om de rooster-data te benaderen.
