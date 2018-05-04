@@ -26,4 +26,6 @@ DB_USER=root
 DB_PASSWORD=password
 ```
 
-Ga verder met stap 2: Database setup
+***
+
+**Ga verder met [stap 2: Database setup](https://github.com/saxionroosters/docs/wiki/Setup-%232:-Database)**
