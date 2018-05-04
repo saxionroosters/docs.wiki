@@ -9,3 +9,4 @@
   * [Zoeken](https://github.com/saxionroosters/docs/wiki)
 * [Saxion Roosters REST API](https://github.com/saxionroosters/docs/wiki/Saxion-Roosters-REST-API)
   * [API server setup](https://github.com/saxionroosters/docs/wiki/API-server-setup)
+  * [Database setup](https://github.com/saxionroosters/docs/wiki/Database-setup)
