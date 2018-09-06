@@ -1,6 +1,6 @@
 * [Home](https://github.com/saxionroosters/docs/wiki)
 * [Over dit project](https://github.com/saxionroosters/docs/wiki/Over-dit-project)
-* [Saxion Roosters REST API](https://github.com/saxionroosters/docs/wiki/Saxion-REST-API)
+* [Saxion Roosters REST API](https://github.com/saxionroosters/docs/wiki/Saxion-Roosters-REST-API)
   * [Authoriseren](https://github.com/saxionroosters/docs/wiki)
   * [Academies](https://github.com/saxionroosters/docs/wiki)
   * [Opleidingen](https://github.com/saxionroosters/docs/wiki)
