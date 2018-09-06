@@ -7,7 +7,7 @@
   * [Klassen](https://github.com/saxionroosters/docs/wiki)
   * [Docenten](https://github.com/saxionroosters/docs/wiki)
   * [Zoeken](https://github.com/saxionroosters/docs/wiki)
-* [saxionroosters API](https://github.com/saxionroosters/docs/wiki/Saxion-Roosters-REST-API)
+* [saxionroosters API](https://github.com/saxionroosters/docs/wiki/saxionroosters-API)
   * [Setup #1: API server](https://github.com/saxionroosters/docs/wiki/Setup-%231:-API-server)
   * [Setup #2: Database](https://github.com/saxionroosters/docs/wiki/Setup-%232:-Database)
   * [Setup #3: Starten en gebruik](https://github.com/saxionroosters/docs/wiki/Setup-%233:-Server-starten-en-gebruik)
